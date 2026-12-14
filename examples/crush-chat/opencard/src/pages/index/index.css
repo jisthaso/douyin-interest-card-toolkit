@@ -1,0 +1,274 @@
+.widget-root {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 3.2vh 4.3vw;
+  background: var(--widget-bg);
+  border: 1px solid var(--widget-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.widget-header,
+.widget-footer {
+  display: flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+}
+
+.widget-header {
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 3.7vh;
+}
+
+.widget-body {
+  box-sizing: border-box;
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  flex-direction: column;
+  width: 100%;
+  min-height: 0;
+}
+
+.widget-footer {
+  box-sizing: border-box;
+  flex-direction: column;
+  width: 100%;
+  padding-top: 3.7vh;
+}
+
+.widget-footer .widget-primary-cta {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 10vh;
+  height: 10vh;
+  padding: 0 4.3vw;
+  background: var(--cta-bg, var(--text-primary));
+  border-radius: var(--radius-xl);
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: 10vh;
+}
+
+.widget-primary-cta .widget-primary-cta-text {
+  color: var(--cta-fg, var(--text-inverse));
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.375rem;
+}
+
+.widget-adaptive {
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+}
+
+.widget-state-message {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* ===== 深夜面馆业务样式（追加在壳层之后） ===== */
+
+
+/* 《crush凌晨发来一条消息》卡面：深夜聊天氛围 */
+.chat-main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: 2.4vh 4vw;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #171D30 0%, #0E1220 100%);
+  box-sizing: border-box;
+}
+
+.chat-time {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.chat-title {
+  margin-top: 0.8vh;
+  color: #ffffff;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.chat-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  margin-top: 2.6vh;
+}
+
+.chat-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 9vw;
+  height: 9vw;
+  border-radius: 10px;
+  background: #FF6B9D;
+  flex-shrink: 0;
+}
+
+.chat-heart {
+  position: relative;
+  width: 3.2vw;
+  height: 3.2vw;
+  border-radius: 1px;
+  background: #ffffff;
+  transform: rotate(45deg);
+}
+
+.chat-heart-l {
+  position: absolute;
+  left: -1.6vw;
+  top: 0;
+  width: 3.2vw;
+  height: 3.2vw;
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+.chat-heart-r {
+  position: absolute;
+  left: 0;
+  top: -1.6vw;
+  width: 3.2vw;
+  height: 3.2vw;
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+.chat-bubble {
+  margin-left: 2.4vw;
+  padding: 1.6vh 4vw;
+  border-radius: 16px;
+  border-bottom-left-radius: 5px;
+  background: #1E2438;
+}
+
+.chat-bubble-text {
+  color: #ffffff;
+  font-size: 1.05rem;
+}
+
+.chat-dot {
+  width: 2vw;
+  height: 2vw;
+  margin-left: 2vw;
+  margin-bottom: 1vh;
+  border-radius: 50%;
+  background: #FF6B9D;
+  flex-shrink: 0;
+}
+
+.chat-options {
+  display: flex;
+  flex-direction: column;
+  margin-top: 2.8vh;
+}
+
+.chat-option {
+  margin-bottom: 1.4vh;
+  padding: 1.7vh 4vw;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 14px;
+  background: #1E2438;
+}
+
+.chat-option-picked {
+  border-color: #FF6B9D;
+  background: #FF6B9D;
+}
+
+.chat-option-text {
+  color: #ffffff;
+  font-size: 0.98rem;
+  line-height: 1.4;
+}
+
+.chat-preview {
+  min-height: 6vh;
+  margin-top: 0.6vh;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.chat-hint {
+  margin-top: 0.4vh;
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+/* ===== 交互修复：卡面大按钮 + 紧凑排版（给大按钮腾位，保证一屏全可点） ===== */
+.chat-main { padding: 1.8vh 4vw; }
+.chat-title { font-size: 1.45rem; margin-top: 0.5vh; }
+.chat-row { margin-top: 1.8vh; }
+.chat-options { margin-top: 1.9vh; }
+.chat-option {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.1vh;
+  padding: 1.35vh 4vw;
+}
+.chat-option-check {
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-left: 2vw;
+}
+.chat-preview { min-height: 5.2vh; margin-top: 0.2vh; }
+.chat-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 1.9vh 0;
+  margin-top: 0.8vh;
+  border-radius: 999px;
+  background: #FF6B9D;
+  box-sizing: border-box;
+}
+.chat-cta-opening { background: #C74A76; }
+.chat-cta-text {
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+.chat-hint { margin-top: 0.9vh; }
+.chat-options { margin-top: 2.4vh; }
+.chat-option { padding: 1.6vh 4vw; margin-bottom: 1.3vh; }
+.chat-preview { min-height: 6vh; }
+.chat-cta { padding: 2.1vh 0; margin-top: 1vh; }

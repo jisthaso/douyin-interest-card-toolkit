@@ -1,0 +1,194 @@
+.widget-root {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 3.2vh 4.3vw;
+  background: var(--widget-bg);
+  border: 1px solid var(--widget-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.widget-header,
+.widget-footer {
+  display: flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+}
+
+.widget-header {
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 3.7vh;
+}
+
+.widget-body {
+  box-sizing: border-box;
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  flex-direction: column;
+  width: 100%;
+  min-height: 0;
+}
+
+.widget-footer {
+  box-sizing: border-box;
+  flex-direction: column;
+  width: 100%;
+  padding-top: 3.7vh;
+}
+
+.widget-footer .widget-primary-cta {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 10vh;
+  height: 10vh;
+  padding: 0 4.3vw;
+  background: var(--cta-bg, var(--text-primary));
+  border-radius: var(--radius-xl);
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: 10vh;
+}
+
+.widget-primary-cta .widget-primary-cta-text {
+  color: var(--cta-fg, var(--text-inverse));
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.375rem;
+}
+
+.widget-adaptive {
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+}
+
+.widget-state-message {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* 涂色乐园卡面 */
+.cl-main {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 14px 14px 12px;
+  background: #fff3e0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.cl-title {
+  color: #e65100;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 36px;
+  text-align: center;
+}
+.cl-tagline {
+  margin-top: 2px;
+  color: #6d4c41;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: center;
+}
+.cl-stage {
+  position: relative;
+  width: 280px;
+  height: 190px;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+.cl-dot { position: absolute; width: 12px; height: 12px; border-radius: 999px; }
+.cl-dot-a { left: 8px; top: 14px; background: #ffd93d; }
+.cl-dot-b { right: 14px; top: 6px; background: #ff6b9d; }
+.cl-dot-c { left: 22px; bottom: 10px; background: #42a5f5; }
+.cl-tail {
+  position: absolute; left: 6px; top: 118px; width: 74px; height: 30px;
+  border: 4px solid #3a2e39; border-radius: 999px;
+  transform: rotate(-24deg);
+}
+.cl-leg {
+  position: absolute; top: 150px; width: 30px; height: 38px;
+  border: 4px solid #3a2e39; border-radius: 14px;
+}
+.cl-leg-l { left: 92px; }
+.cl-leg-r { left: 168px; }
+.cl-body {
+  position: absolute; left: 62px; top: 74px; width: 156px; height: 104px;
+  border: 4px solid #3a2e39; border-radius: 999px;
+}
+.cl-spike {
+  position: absolute; width: 30px; height: 30px;
+  background: #ffd93d; border: 4px solid #3a2e39; border-radius: 6px;
+  transform: rotate(45deg);
+}
+.cl-spike-1 { left: 92px; top: 52px; }
+.cl-spike-2 { left: 132px; top: 40px; background: #ff9800; }
+.cl-spike-3 { left: 166px; top: 58px; }
+.cl-belly {
+  position: absolute; left: 112px; top: 112px; width: 84px; height: 56px;
+  background: #fff9c4; border: 4px solid #3a2e39; border-radius: 999px;
+}
+.cl-head {
+  position: absolute; right: 16px; top: 26px; width: 92px; height: 84px;
+  border: 4px solid #3a2e39; border-radius: 999px;
+}
+.cl-snout {
+  position: absolute; right: 2px; top: 66px; width: 56px; height: 42px;
+  background: #c8e6c9; border: 4px solid #3a2e39; border-radius: 999px;
+}
+.cl-eye {
+  position: absolute; right: 62px; top: 52px; width: 11px; height: 11px;
+  background: #3a2e39; border-radius: 999px;
+}
+.cl-cheek {
+  position: absolute; right: 52px; top: 84px; width: 22px; height: 22px;
+  background: #ff6b9d; border: 3px solid #3a2e39; border-radius: 999px;
+}
+.cl-palette {
+  display: flex; flex-direction: row; justify-content: center;
+  width: 100%; margin-top: 4px;
+}
+.cl-swatch {
+  width: 30px; height: 30px; margin: 0 3px;
+  border: 3px solid rgba(58, 46, 57, 0.3); border-radius: 999px;
+  flex-shrink: 0;
+}
+.cl-swatch-on { border: 5px solid #3a2e39; }
+.cl-feedback {
+  margin-top: 8px; color: #6d4c41; font-size: 15px; font-weight: 700;
+  line-height: 20px; text-align: center;
+}
+.cl-cta {
+  box-sizing: border-box;
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; height: 56px; margin-top: 10px;
+  background: #ff6b9d; border-radius: 999px; flex-shrink: 0;
+}
+.cl-cta-pressed { opacity: 0.7; }
+.cl-cta-text { color: #ffffff; font-size: 21px; font-weight: 800; line-height: 26px; }

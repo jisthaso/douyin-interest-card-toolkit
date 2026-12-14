@@ -1,0 +1,291 @@
+.widget-root {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 3.2vh 4.3vw;
+  background: var(--widget-bg);
+  border: 1px solid var(--widget-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.widget-header,
+.widget-footer {
+  display: flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+}
+
+.widget-header {
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 3.7vh;
+}
+
+.widget-body {
+  box-sizing: border-box;
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  flex-direction: column;
+  width: 100%;
+  min-height: 0;
+}
+
+.widget-footer {
+  box-sizing: border-box;
+  flex-direction: column;
+  width: 100%;
+  padding-top: 3.7vh;
+}
+
+.widget-footer .widget-primary-cta {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 10vh;
+  height: 10vh;
+  padding: 0 4.3vw;
+  background: var(--cta-bg, var(--text-primary));
+  border-radius: var(--radius-xl);
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: 10vh;
+}
+
+.widget-primary-cta .widget-primary-cta-text {
+  color: var(--cta-fg, var(--text-inverse));
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.375rem;
+}
+
+.widget-adaptive {
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+}
+
+.widget-state-message {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* ===== 打砖块大作战业务样式（追加在壳层之后） ===== */
+
+.bk-main {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.bk-title-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  flex-grow: 0;
+  flex-shrink: 0;
+}
+
+.bk-title {
+  color: #ffd60a;
+  font-size: 1.95rem;
+  font-weight: 800;
+  line-height: 2.35rem;
+  text-align: center;
+}
+
+.bk-tagline {
+  color: #e5e7eb;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.45rem;
+  text-align: center;
+  margin-top: 4px;
+  padding: 0 12px;
+}
+
+.bk-play {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  min-height: 0;
+  margin-top: 2vh;
+  background: linear-gradient(180deg, #141a33 0%, #0b0f1e 100%);
+  border: 1px solid rgba(125, 211, 252, 0.35);
+  border-radius: 14px;
+  padding: 1.8vh 3.6vw;
+}
+
+.bk-play-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.bk-play-title {
+  color: #a5e3ff;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.35rem;
+}
+
+.bk-play-count {
+  color: #ffd60a;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.35rem;
+}
+
+.bk-grid {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 1.6vh;
+  flex-shrink: 0;
+}
+
+.bk-grid-row {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  margin-bottom: 6px;
+}
+
+.bk-brick {
+  box-sizing: border-box;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  height: 33px;
+  border-radius: 6px;
+  margin-right: 6px;
+}
+
+.bk-brick-broken {
+  border: 1px dashed rgba(255, 255, 255, 0.22);
+}
+
+.bk-brick-mark {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.85rem;
+  font-weight: 800;
+  line-height: 1.1rem;
+}
+
+.bk-paddle-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-top: 1.2vh;
+  flex-shrink: 0;
+}
+
+.bk-ball {
+  width: 13px;
+  height: 13px;
+  border-radius: 999px;
+  background: #ffffff;
+  margin-bottom: 7px;
+}
+
+.bk-paddle {
+  width: 34%;
+  height: 10px;
+  border-radius: 999px;
+  background: #22d3ee;
+}
+
+.bk-feedback {
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4rem;
+  text-align: center;
+  margin-top: 2vh;
+  padding: 0 8px;
+  flex-shrink: 0;
+}
+
+.bk-reset {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  border: 1px solid rgba(125, 211, 252, 0.6);
+  border-radius: 999px;
+  padding: 0.7vh 5vw;
+  margin-top: 1.2vh;
+  flex-shrink: 0;
+}
+
+.bk-reset-text {
+  color: #a5e3ff;
+  font-size: 0.92rem;
+  font-weight: 800;
+  line-height: 1.3rem;
+}
+
+.bk-cta {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 62px;
+  padding: 14px 32px;
+  margin-top: 2vh;
+  background: linear-gradient(90deg, #ff8c42 0%, #ff4d6d 100%);
+  border-radius: 999px;
+  flex-grow: 0;
+  flex-shrink: 0;
+}
+
+.bk-cta-pressed {
+  opacity: 0.75;
+}
+
+.bk-cta-text {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.5rem;
+  text-align: center;
+}
